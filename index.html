@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Workshop 5 Smart Forms</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="wrap">
+    <h1>Signup Form</h1>
+
+    <div id="errorSummary" class="errorSummary" role="alert" aria-live="assertive" tabindex="-1" hidden></div>
+
+    <form id="signupForm" novalidate>
+      <fieldset>
+        <legend>Personal details</legend>
+
+        <div class="field">
+          <label for="fullName">Full name</label>
+          <input id="fullName" name="fullName" type="text" required minlength="2" autocomplete="name">
+          <div class="error" id="fullNameError" aria-live="polite"></div>
+        </div>
+
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required autocomplete="email">
+          <div class="error" id="emailError" aria-live="polite"></div>
+        </div>
+
+        <div class="field">
+          <label for="phone">Phone</label>
+          <input id="phone" name="phone" type="tel" required inputmode="tel" autocomplete="tel"
+                 placeholder="Example +358401234567">
+          <div class="hint" id="phoneHint">Spaces and symbols are allowed, it will be cleaned when you leave the field</div>
+          <div class="error" id="phoneError" aria-live="polite"></div>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Preferences</legend>
+
+        <div class="field">
+          <label for="role">Role</label>
+          <select id="role" name="role" required>
+            <option value="">Choose one</option>
+            <option value="student">Student</option>
+            <option value="professional">Professional</option>
+            <option value="other">Other</option>
+          </select>
+          <div class="error" id="roleError" aria-live="polite"></div>
+        </div>
+
+        <div class="field checkboxRow">
+          <input id="terms" name="terms" type="checkbox" required>
+          <label for="terms">I accept the terms</label>
+        </div>
+        <div class="error" id="termsError" aria-live="polite"></div>
+      </fieldset>
+
+      <button type="submit">Submit</button>
+      <button type="button" id="clearBtn">Clear saved draft</button>
+
+      <p class="smallNote" id="saveNote" aria-live="polite"></p>
+    </form>
+
+    <section class="saved">
+      <h2>Saved submissions</h2>
+      <ul id="submissionsList"></ul>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

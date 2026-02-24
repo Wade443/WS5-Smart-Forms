@@ -1,0 +1,92 @@
+:root {
+  font-family: system-ui, Arial, sans-serif;
+  line-height: 1.4;
+}
+
+.wrap {
+  max-width: 680px;
+  margin: 24px auto;
+  padding: 16px;
+}
+
+fieldset {
+  border: 1px solid #bbb;
+  padding: 14px;
+  margin: 14px 0;
+  border-radius: 10px;
+}
+
+legend {
+  padding: 0 8px;
+  font-weight: 700;
+}
+
+.field {
+  margin: 12px 0;
+  display: grid;
+  gap: 6px;
+}
+
+label {
+  font-weight: 600;
+}
+
+input, select, button {
+  font-size: 16px;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #888;
+}
+
+button {
+  cursor: pointer;
+  margin-right: 10px;
+}
+
+.hint {
+  font-size: 13px;
+  color: #444;
+}
+
+.smallNote {
+  margin-top: 10px;
+  font-size: 13px;
+  color: #333;
+}
+
+.error {
+  font-size: 13px;
+  color: #b00020;
+  min-height: 18px;
+}
+
+input[aria-invalid="true"], select[aria-invalid="true"] {
+  border: 2px solid #b00020;
+  outline: none;
+}
+
+.errorSummary {
+  border: 2px solid #b00020;
+  background: #fff2f4;
+  padding: 12px;
+  border-radius: 10px;
+  margin: 12px 0;
+}
+
+.checkboxRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.saved {
+  margin-top: 20px;
+}
+
+.saved ul {
+  padding-left: 18px;
+}
+
+.saved li {
+  margin: 8px 0;
+}
